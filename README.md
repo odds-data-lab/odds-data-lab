@@ -1,5 +1,7 @@
 # Odds Data Lab
 
+<img src="avatar.svg" alt="Odds Data Lab" width="160">
+
 Football & NBA match data, odds methodology and a public
 prediction ledger. English first, with Spanish content for
 readers in Mexico and Latin America. More languages will follow
